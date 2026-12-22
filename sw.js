@@ -1,5 +1,5 @@
 // جووول SW: هيكل التطبيق فقط؛ البيانات الحية لا تُخزَّن أبدًا حتى لا تظهر نتائج قديمة.
-const CACHE = 'goool-shell-v1';
+const CACHE = 'goool-shell-v2';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
